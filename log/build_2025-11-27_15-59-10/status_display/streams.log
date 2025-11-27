@@ -1,0 +1,34 @@
+[0.086s] Invoking command in '/home/ros/chapt3/topic_practice_ws/src/build/status_display': AMENT_PREFIX_PATH=/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/ros/chapt3/topic_practice_ws/src/status_display -DCMAKE_INSTALL_PREFIX=/home/ros/chapt3/topic_practice_ws/src/install/status_display
+[0.162s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.001s] -- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)
+[1.142s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.157s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.188s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.252s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.329s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.501s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.503s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[2.015s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.309s] -- Found status_interfaces: 0.0.0 (/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/cmake)
+[2.524s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.801s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.803s] -- Configured cppcheck include dirs: 
+[2.803s] -- Configured cppcheck exclude dirs and/or files: 
+[2.807s] -- Added test 'lint_cmake' to check CMake code style
+[2.815s] -- Added test 'uncrustify' to check C / C++ code style
+[2.816s] -- Configured uncrustify additional arguments: 
+[2.819s] -- Added test 'xmllint' to check XML markup files
+[2.827s] -- Configuring done
+[2.885s] -- Generating done
+[2.910s] -- Build files have been written to: /home/ros/chapt3/topic_practice_ws/src/build/status_display
+[2.937s] Invoked command in '/home/ros/chapt3/topic_practice_ws/src/build/status_display' returned '0': AMENT_PREFIX_PATH=/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/ros/chapt3/topic_practice_ws/src/status_display -DCMAKE_INSTALL_PREFIX=/home/ros/chapt3/topic_practice_ws/src/install/status_display
+[2.946s] Invoking command in '/home/ros/chapt3/topic_practice_ws/src/build/status_display': AMENT_PREFIX_PATH=/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/ros/chapt3/topic_practice_ws/src/build/status_display -- -j2 -l2
+[3.222s] [ 50%] [32mBuilding CXX object CMakeFiles/hello_qt.dir/src/hello_qt.cpp.o[0m
+[6.901s] [01m[K/home/ros/chapt3/topic_practice_ws/src/status_display/src/hello_qt.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[6.902s] [01m[K/home/ros/chapt3/topic_practice_ws/src/status_display/src/hello_qt.cpp:8:23:[m[K [01;31m[Kerror: [m[K‘[01m[KQSstring[m[K’ has not been declared
+[6.902s]     8 |     QString message = [01;31m[KQSstring[m[K::fromStdString("hello 流水qt");
+[6.902s]       |                       [01;31m[K^~~~~~~~[m[K
+[7.383s] gmake[2]: *** [CMakeFiles/hello_qt.dir/build.make:76：CMakeFiles/hello_qt.dir/src/hello_qt.cpp.o] 错误 1
+[7.384s] gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/hello_qt.dir/all] 错误 2
+[7.389s] gmake: *** [Makefile:146：all] 错误 2
+[7.397s] Invoked command in '/home/ros/chapt3/topic_practice_ws/src/build/status_display' returned '2': AMENT_PREFIX_PATH=/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/ros/chapt3/topic_practice_ws/src/build/status_display -- -j2 -l2

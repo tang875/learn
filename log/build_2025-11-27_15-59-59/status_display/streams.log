@@ -1,0 +1,25 @@
+[0.063s] Invoking command in '/home/ros/chapt3/topic_practice_ws/src/build/status_display': AMENT_PREFIX_PATH=/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/ros/chapt3/topic_practice_ws/src/build/status_display -- -j2 -l2
+[0.247s] [35m[1mConsolidate compiler generated dependencies of target hello_qt[0m
+[0.314s] [ 50%] [32mBuilding CXX object CMakeFiles/hello_qt.dir/src/hello_qt.cpp.o[0m
+[4.859s] [100%] [32m[1mLinking CXX executable hello_qt[0m
+[5.908s] [100%] Built target hello_qt
+[5.946s] Invoked command in '/home/ros/chapt3/topic_practice_ws/src/build/status_display' returned '0': AMENT_PREFIX_PATH=/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/ros/chapt3/topic_practice_ws/src/build/status_display -- -j2 -l2
+[5.961s] Invoking command in '/home/ros/chapt3/topic_practice_ws/src/build/status_display': AMENT_PREFIX_PATH=/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/ros/chapt3/topic_practice_ws/src/build/status_display
+[6.009s] -- Install configuration: ""
+[6.010s] -- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_display/lib/status_display/hello_qt
+[6.010s] -- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_display/share/ament_index/resource_index/package_run_dependencies/status_display
+[6.018s] -- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_display/share/ament_index/resource_index/parent_prefix_path/status_display
+[6.019s] -- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_display/share/status_display/environment/ament_prefix_path.sh
+[6.019s] -- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_display/share/status_display/environment/ament_prefix_path.dsv
+[6.020s] -- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_display/share/status_display/environment/path.sh
+[6.020s] -- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_display/share/status_display/environment/path.dsv
+[6.020s] -- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_display/share/status_display/local_setup.bash
+[6.020s] -- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_display/share/status_display/local_setup.sh
+[6.021s] -- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_display/share/status_display/local_setup.zsh
+[6.021s] -- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_display/share/status_display/local_setup.dsv
+[6.021s] -- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_display/share/status_display/package.dsv
+[6.022s] -- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_display/share/ament_index/resource_index/packages/status_display
+[6.024s] -- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_display/share/status_display/cmake/status_displayConfig.cmake
+[6.025s] -- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_display/share/status_display/cmake/status_displayConfig-version.cmake
+[6.025s] -- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_display/share/status_display/package.xml
+[6.040s] Invoked command in '/home/ros/chapt3/topic_practice_ws/src/build/status_display' returned '0': AMENT_PREFIX_PATH=/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/ros/chapt3/topic_practice_ws/src/build/status_display

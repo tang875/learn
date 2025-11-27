@@ -1,0 +1,50 @@
+[0.095s] Invoking command in '/home/ros/chapt3/topic_practice_ws/src/build/status_display': AMENT_PREFIX_PATH=/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/ros/chapt3/topic_practice_ws/src/status_display -DCMAKE_INSTALL_PREFIX=/home/ros/chapt3/topic_practice_ws/src/install/status_display
+[2.304s] -- The C compiler identification is GNU 11.4.0
+[3.058s] -- The CXX compiler identification is GNU 11.4.0
+[3.107s] -- Detecting C compiler ABI info
+[3.522s] -- Detecting C compiler ABI info - done
+[3.541s] -- Check for working C compiler: /usr/bin/cc - skipped
+[3.541s] -- Detecting C compile features
+[3.542s] -- Detecting C compile features - done
+[3.555s] -- Detecting CXX compiler ABI info
+[3.920s] -- Detecting CXX compiler ABI info - done
+[3.949s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[3.951s] -- Detecting CXX compile features
+[3.953s] -- Detecting CXX compile features - done
+[3.974s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[4.561s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[4.906s] -- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)
+[5.098s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[5.118s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[5.147s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[5.197s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[5.260s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[5.497s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[5.515s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[5.983s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[6.084s] -- Found FastRTPS: /opt/ros/humble/include  
+[6.228s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[6.281s] -- Looking for pthread.h
+[6.598s] -- Looking for pthread.h - found
+[6.598s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[7.039s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[7.048s] -- Found Threads: TRUE  
+[7.356s] -- Found status_interfaces: 0.0.0 (/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/cmake)
+[7.419s] [31mCMake Error at /usr/lib/x86_64-linux-gnu/cmake/Qt5/Qt5Config.cmake:28 (find_package):
+[7.420s]   Could not find a package configuration file provided by "Qt5widgets" with
+[7.420s]   any of the following names:
+[7.422s] 
+[7.422s]     Qt5widgetsConfig.cmake
+[7.422s]     qt5widgets-config.cmake
+[7.422s] 
+[7.422s]   Add the installation prefix of "Qt5widgets" to CMAKE_PREFIX_PATH or set
+[7.423s]   "Qt5widgets_DIR" to a directory containing one of the above files.  If
+[7.423s]   "Qt5widgets" provides a separate development package or SDK, be sure it has
+[7.423s]   been installed.
+[7.423s] Call Stack (most recent call first):
+[7.425s]   CMakeLists.txt:13 (find_package)
+[7.426s] 
+[7.426s] [0m
+[7.426s] -- Configuring incomplete, errors occurred!
+[7.426s] See also "/home/ros/chapt3/topic_practice_ws/src/build/status_display/CMakeFiles/CMakeOutput.log".
+[7.466s] Invoked command in '/home/ros/chapt3/topic_practice_ws/src/build/status_display' returned '1': AMENT_PREFIX_PATH=/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/ros/chapt3/topic_practice_ws/src/status_display -DCMAKE_INSTALL_PREFIX=/home/ros/chapt3/topic_practice_ws/src/install/status_display

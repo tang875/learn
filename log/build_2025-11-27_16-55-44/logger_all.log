@@ -1,0 +1,229 @@
+[0.846s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.846s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=2, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x762417c1ba00>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x762417dc9060>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x762417dc9060>>)
+[2.361s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[2.362s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[2.362s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[2.362s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[2.362s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[2.363s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[2.363s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/ros/chapt3/topic_practice_ws/src'
+[2.363s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[2.365s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[2.365s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[2.367s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[2.367s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[2.367s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[2.367s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[2.367s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[2.367s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[2.470s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[2.471s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[2.471s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[2.471s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[2.471s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[2.472s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[2.473s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[2.473s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[2.474s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[2.474s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[2.474s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[2.474s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[2.474s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[2.474s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[2.475s] Level 1:colcon.colcon_core.package_identification:_identify(status_display) by extensions ['ignore', 'ignore_ament_install']
+[2.476s] Level 1:colcon.colcon_core.package_identification:_identify(status_display) by extension 'ignore'
+[2.477s] Level 1:colcon.colcon_core.package_identification:_identify(status_display) by extension 'ignore_ament_install'
+[2.477s] Level 1:colcon.colcon_core.package_identification:_identify(status_display) by extensions ['colcon_pkg']
+[2.477s] Level 1:colcon.colcon_core.package_identification:_identify(status_display) by extension 'colcon_pkg'
+[2.477s] Level 1:colcon.colcon_core.package_identification:_identify(status_display) by extensions ['colcon_meta']
+[2.477s] Level 1:colcon.colcon_core.package_identification:_identify(status_display) by extension 'colcon_meta'
+[2.477s] Level 1:colcon.colcon_core.package_identification:_identify(status_display) by extensions ['ros']
+[2.477s] Level 1:colcon.colcon_core.package_identification:_identify(status_display) by extension 'ros'
+[2.490s] DEBUG:colcon.colcon_core.package_identification:Package 'status_display' with type 'ros.ament_cmake' and name 'status_display'
+[2.492s] Level 1:colcon.colcon_core.package_identification:_identify(status_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[2.492s] Level 1:colcon.colcon_core.package_identification:_identify(status_interfaces) by extension 'ignore'
+[2.492s] Level 1:colcon.colcon_core.package_identification:_identify(status_interfaces) by extension 'ignore_ament_install'
+[2.493s] Level 1:colcon.colcon_core.package_identification:_identify(status_interfaces) by extensions ['colcon_pkg']
+[2.493s] Level 1:colcon.colcon_core.package_identification:_identify(status_interfaces) by extension 'colcon_pkg'
+[2.493s] Level 1:colcon.colcon_core.package_identification:_identify(status_interfaces) by extensions ['colcon_meta']
+[2.493s] Level 1:colcon.colcon_core.package_identification:_identify(status_interfaces) by extension 'colcon_meta'
+[2.493s] Level 1:colcon.colcon_core.package_identification:_identify(status_interfaces) by extensions ['ros']
+[2.493s] Level 1:colcon.colcon_core.package_identification:_identify(status_interfaces) by extension 'ros'
+[2.495s] DEBUG:colcon.colcon_core.package_identification:Package 'status_interfaces' with type 'ros.ament_cmake' and name 'status_interfaces'
+[2.496s] Level 1:colcon.colcon_core.package_identification:_identify(status_publisher) by extensions ['ignore', 'ignore_ament_install']
+[2.496s] Level 1:colcon.colcon_core.package_identification:_identify(status_publisher) by extension 'ignore'
+[2.497s] Level 1:colcon.colcon_core.package_identification:_identify(status_publisher) by extension 'ignore_ament_install'
+[2.497s] Level 1:colcon.colcon_core.package_identification:_identify(status_publisher) by extensions ['colcon_pkg']
+[2.497s] Level 1:colcon.colcon_core.package_identification:_identify(status_publisher) by extension 'colcon_pkg'
+[2.497s] Level 1:colcon.colcon_core.package_identification:_identify(status_publisher) by extensions ['colcon_meta']
+[2.497s] Level 1:colcon.colcon_core.package_identification:_identify(status_publisher) by extension 'colcon_meta'
+[2.497s] Level 1:colcon.colcon_core.package_identification:_identify(status_publisher) by extensions ['ros']
+[2.498s] Level 1:colcon.colcon_core.package_identification:_identify(status_publisher) by extension 'ros'
+[2.502s] DEBUG:colcon.colcon_core.package_identification:Package 'status_publisher' with type 'ros.ament_python' and name 'status_publisher'
+[2.503s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[2.504s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[2.504s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[2.504s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[2.504s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[2.683s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[2.684s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[2.698s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 3 installed packages in /home/ros/chapt3/topic_practice_ws/src/install
+[2.706s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 271 installed packages in /opt/ros/humble
+[2.732s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[3.343s] Level 5:colcon.colcon_core.verb:set package 'status_interfaces' build argument 'cmake_args' from command line to 'None'
+[3.344s] Level 5:colcon.colcon_core.verb:set package 'status_interfaces' build argument 'cmake_target' from command line to 'None'
+[3.344s] Level 5:colcon.colcon_core.verb:set package 'status_interfaces' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[3.344s] Level 5:colcon.colcon_core.verb:set package 'status_interfaces' build argument 'cmake_clean_cache' from command line to 'False'
+[3.344s] Level 5:colcon.colcon_core.verb:set package 'status_interfaces' build argument 'cmake_clean_first' from command line to 'False'
+[3.344s] Level 5:colcon.colcon_core.verb:set package 'status_interfaces' build argument 'cmake_force_configure' from command line to 'False'
+[3.344s] Level 5:colcon.colcon_core.verb:set package 'status_interfaces' build argument 'ament_cmake_args' from command line to 'None'
+[3.344s] Level 5:colcon.colcon_core.verb:set package 'status_interfaces' build argument 'catkin_cmake_args' from command line to 'None'
+[3.344s] Level 5:colcon.colcon_core.verb:set package 'status_interfaces' build argument 'catkin_skip_building_tests' from command line to 'False'
+[3.345s] DEBUG:colcon.colcon_core.verb:Building package 'status_interfaces' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ros/chapt3/topic_practice_ws/src/build/status_interfaces', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces', 'merge_install': False, 'path': '/home/ros/chapt3/topic_practice_ws/src/status_interfaces', 'symlink_install': False, 'test_result_base': None}
+[3.346s] Level 5:colcon.colcon_core.verb:set package 'status_publisher' build argument 'cmake_args' from command line to 'None'
+[3.346s] Level 5:colcon.colcon_core.verb:set package 'status_publisher' build argument 'cmake_target' from command line to 'None'
+[3.346s] Level 5:colcon.colcon_core.verb:set package 'status_publisher' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[3.346s] Level 5:colcon.colcon_core.verb:set package 'status_publisher' build argument 'cmake_clean_cache' from command line to 'False'
+[3.348s] Level 5:colcon.colcon_core.verb:set package 'status_publisher' build argument 'cmake_clean_first' from command line to 'False'
+[3.348s] Level 5:colcon.colcon_core.verb:set package 'status_publisher' build argument 'cmake_force_configure' from command line to 'False'
+[3.348s] Level 5:colcon.colcon_core.verb:set package 'status_publisher' build argument 'ament_cmake_args' from command line to 'None'
+[3.348s] Level 5:colcon.colcon_core.verb:set package 'status_publisher' build argument 'catkin_cmake_args' from command line to 'None'
+[3.348s] Level 5:colcon.colcon_core.verb:set package 'status_publisher' build argument 'catkin_skip_building_tests' from command line to 'False'
+[3.348s] DEBUG:colcon.colcon_core.verb:Building package 'status_publisher' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ros/chapt3/topic_practice_ws/src/build/status_publisher', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ros/chapt3/topic_practice_ws/src/install/status_publisher', 'merge_install': False, 'path': '/home/ros/chapt3/topic_practice_ws/src/status_publisher', 'symlink_install': False, 'test_result_base': None}
+[3.349s] Level 5:colcon.colcon_core.verb:set package 'status_display' build argument 'cmake_args' from command line to 'None'
+[3.349s] Level 5:colcon.colcon_core.verb:set package 'status_display' build argument 'cmake_target' from command line to 'None'
+[3.349s] Level 5:colcon.colcon_core.verb:set package 'status_display' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[3.349s] Level 5:colcon.colcon_core.verb:set package 'status_display' build argument 'cmake_clean_cache' from command line to 'False'
+[3.349s] Level 5:colcon.colcon_core.verb:set package 'status_display' build argument 'cmake_clean_first' from command line to 'False'
+[3.349s] Level 5:colcon.colcon_core.verb:set package 'status_display' build argument 'cmake_force_configure' from command line to 'False'
+[3.349s] Level 5:colcon.colcon_core.verb:set package 'status_display' build argument 'ament_cmake_args' from command line to 'None'
+[3.349s] Level 5:colcon.colcon_core.verb:set package 'status_display' build argument 'catkin_cmake_args' from command line to 'None'
+[3.349s] Level 5:colcon.colcon_core.verb:set package 'status_display' build argument 'catkin_skip_building_tests' from command line to 'False'
+[3.350s] DEBUG:colcon.colcon_core.verb:Building package 'status_display' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ros/chapt3/topic_practice_ws/src/build/status_display', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ros/chapt3/topic_practice_ws/src/install/status_display', 'merge_install': False, 'path': '/home/ros/chapt3/topic_practice_ws/src/status_display', 'symlink_install': False, 'test_result_base': None}
+[3.350s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[3.353s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[3.356s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ros/chapt3/topic_practice_ws/src/status_interfaces' with build type 'ament_cmake'
+[3.356s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ros/chapt3/topic_practice_ws/src/status_interfaces'
+[3.377s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[3.378s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.378s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.396s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/ros/chapt3/topic_practice_ws/src/status_publisher' with build type 'ament_python'
+[3.397s] Level 1:colcon.colcon_core.shell:create_environment_hook('status_publisher', 'ament_prefix_path')
+[3.397s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ros/chapt3/topic_practice_ws/src/install/status_publisher/share/status_publisher/hook/ament_prefix_path.ps1'
+[3.405s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ros/chapt3/topic_practice_ws/src/install/status_publisher/share/status_publisher/hook/ament_prefix_path.dsv'
+[3.413s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ros/chapt3/topic_practice_ws/src/install/status_publisher/share/status_publisher/hook/ament_prefix_path.sh'
+[3.422s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.423s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[3.507s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ros/chapt3/topic_practice_ws/src/build/status_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros/chapt3/topic_practice_ws/src/install/status_publisher:/opt/ros/humble /usr/bin/cmake --build /home/ros/chapt3/topic_practice_ws/src/build/status_interfaces -- -j2 -l2
+[6.026s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/ros/chapt3/topic_practice_ws/src/status_publisher'
+[6.027s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[6.027s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[8.426s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ros/chapt3/topic_practice_ws/src/status_publisher': PYTHONPATH=/home/ros/chapt3/topic_practice_ws/src/build/status_publisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ros/chapt3/topic_practice_ws/src/install/status_publisher/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/status_publisher build --build-base /home/ros/chapt3/topic_practice_ws/src/build/status_publisher/build install --record /home/ros/chapt3/topic_practice_ws/src/build/status_publisher/install.log --single-version-externally-managed install_data
+[10.040s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ros/chapt3/topic_practice_ws/src/build/status_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros/chapt3/topic_practice_ws/src/install/status_publisher:/opt/ros/humble /usr/bin/cmake --build /home/ros/chapt3/topic_practice_ws/src/build/status_interfaces -- -j2 -l2
+[10.100s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ros/chapt3/topic_practice_ws/src/build/status_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros/chapt3/topic_practice_ws/src/install/status_publisher:/opt/ros/humble /usr/bin/cmake --install /home/ros/chapt3/topic_practice_ws/src/build/status_interfaces
+[10.529s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(status_interfaces)
+[10.531s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ros/chapt3/topic_practice_ws/src/build/status_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ros/chapt3/topic_practice_ws/src/install/status_publisher:/opt/ros/humble /usr/bin/cmake --install /home/ros/chapt3/topic_practice_ws/src/build/status_interfaces
+[10.561s] Level 1:colcon.colcon_core.environment:checking '/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces' for CMake module files
+[10.562s] Level 1:colcon.colcon_core.environment:checking '/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces' for CMake config files
+[10.567s] Level 1:colcon.colcon_core.shell:create_environment_hook('status_interfaces', 'cmake_prefix_path')
+[10.567s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/hook/cmake_prefix_path.ps1'
+[10.578s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/hook/cmake_prefix_path.dsv'
+[10.580s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/hook/cmake_prefix_path.sh'
+[10.587s] Level 1:colcon.colcon_core.environment:checking '/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/lib'
+[10.592s] Level 1:colcon.colcon_core.shell:create_environment_hook('status_interfaces', 'ld_library_path_lib')
+[10.594s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/hook/ld_library_path_lib.ps1'
+[10.601s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/hook/ld_library_path_lib.dsv'
+[10.602s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/hook/ld_library_path_lib.sh'
+[10.605s] Level 1:colcon.colcon_core.environment:checking '/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/bin'
+[10.605s] Level 1:colcon.colcon_core.environment:checking '/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/lib/pkgconfig/status_interfaces.pc'
+[10.607s] Level 1:colcon.colcon_core.environment:checking '/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/lib/python3.10/site-packages'
+[10.609s] Level 1:colcon.colcon_core.environment:checking '/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/bin'
+[10.612s] INFO:colcon.colcon_core.shell:Creating package script '/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/package.ps1'
+[10.619s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/package.dsv'
+[10.622s] INFO:colcon.colcon_core.shell:Creating package script '/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/package.sh'
+[10.627s] INFO:colcon.colcon_core.shell:Creating package script '/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/package.bash'
+[10.631s] INFO:colcon.colcon_core.shell:Creating package script '/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/package.zsh'
+[10.636s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/colcon-core/packages/status_interfaces)
+[10.637s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(status_interfaces)
+[10.638s] Level 1:colcon.colcon_core.environment:checking '/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces' for CMake module files
+[10.641s] Level 1:colcon.colcon_core.environment:checking '/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces' for CMake config files
+[10.642s] Level 1:colcon.colcon_core.shell:create_environment_hook('status_interfaces', 'cmake_prefix_path')
+[10.643s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/hook/cmake_prefix_path.ps1'
+[10.645s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/hook/cmake_prefix_path.dsv'
+[10.646s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/hook/cmake_prefix_path.sh'
+[10.648s] Level 1:colcon.colcon_core.environment:checking '/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/lib'
+[10.648s] Level 1:colcon.colcon_core.shell:create_environment_hook('status_interfaces', 'ld_library_path_lib')
+[10.649s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/hook/ld_library_path_lib.ps1'
+[10.650s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/hook/ld_library_path_lib.dsv'
+[10.653s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/hook/ld_library_path_lib.sh'
+[10.654s] Level 1:colcon.colcon_core.environment:checking '/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/bin'
+[10.655s] Level 1:colcon.colcon_core.environment:checking '/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/lib/pkgconfig/status_interfaces.pc'
+[10.655s] Level 1:colcon.colcon_core.environment:checking '/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/lib/python3.10/site-packages'
+[10.658s] Level 1:colcon.colcon_core.environment:checking '/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/bin'
+[10.659s] INFO:colcon.colcon_core.shell:Creating package script '/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/package.ps1'
+[10.661s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/package.dsv'
+[10.663s] INFO:colcon.colcon_core.shell:Creating package script '/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/package.sh'
+[10.665s] INFO:colcon.colcon_core.shell:Creating package script '/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/package.bash'
+[10.667s] INFO:colcon.colcon_core.shell:Creating package script '/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/package.zsh'
+[10.668s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/colcon-core/packages/status_interfaces)
+[10.672s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/ros/chapt3/topic_practice_ws/src/status_display' with build type 'ament_cmake'
+[10.673s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/ros/chapt3/topic_practice_ws/src/status_display'
+[10.673s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[10.674s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[10.696s] Level 1:colcon.colcon_core.environment:checking '/home/ros/chapt3/topic_practice_ws/src/install/status_publisher' for CMake module files
+[10.701s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ros/chapt3/topic_practice_ws/src/status_publisher' returned '0': PYTHONPATH=/home/ros/chapt3/topic_practice_ws/src/build/status_publisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ros/chapt3/topic_practice_ws/src/install/status_publisher/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/status_publisher build --build-base /home/ros/chapt3/topic_practice_ws/src/build/status_publisher/build install --record /home/ros/chapt3/topic_practice_ws/src/build/status_publisher/install.log --single-version-externally-managed install_data
+[10.702s] Level 1:colcon.colcon_core.environment:checking '/home/ros/chapt3/topic_practice_ws/src/install/status_publisher' for CMake config files
+[10.713s] Level 1:colcon.colcon_core.environment:checking '/home/ros/chapt3/topic_practice_ws/src/install/status_publisher/lib'
+[10.714s] Level 1:colcon.colcon_core.environment:checking '/home/ros/chapt3/topic_practice_ws/src/install/status_publisher/bin'
+[10.714s] Level 1:colcon.colcon_core.environment:checking '/home/ros/chapt3/topic_practice_ws/src/install/status_publisher/lib/pkgconfig/status_publisher.pc'
+[10.719s] Level 1:colcon.colcon_core.environment:checking '/home/ros/chapt3/topic_practice_ws/src/install/status_publisher/lib/python3.10/site-packages'
+[10.719s] Level 1:colcon.colcon_core.shell:create_environment_hook('status_publisher', 'pythonpath')
+[10.720s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ros/chapt3/topic_practice_ws/src/install/status_publisher/share/status_publisher/hook/pythonpath.ps1'
+[10.724s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ros/chapt3/topic_practice_ws/src/install/status_publisher/share/status_publisher/hook/pythonpath.dsv'
+[10.725s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ros/chapt3/topic_practice_ws/src/install/status_publisher/share/status_publisher/hook/pythonpath.sh'
+[10.729s] Level 1:colcon.colcon_core.environment:checking '/home/ros/chapt3/topic_practice_ws/src/install/status_publisher/bin'
+[10.729s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(status_publisher)
+[10.731s] INFO:colcon.colcon_core.shell:Creating package script '/home/ros/chapt3/topic_practice_ws/src/install/status_publisher/share/status_publisher/package.ps1'
+[10.733s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ros/chapt3/topic_practice_ws/src/install/status_publisher/share/status_publisher/package.dsv'
+[10.736s] INFO:colcon.colcon_core.shell:Creating package script '/home/ros/chapt3/topic_practice_ws/src/install/status_publisher/share/status_publisher/package.sh'
+[10.740s] INFO:colcon.colcon_core.shell:Creating package script '/home/ros/chapt3/topic_practice_ws/src/install/status_publisher/share/status_publisher/package.bash'
+[10.743s] INFO:colcon.colcon_core.shell:Creating package script '/home/ros/chapt3/topic_practice_ws/src/install/status_publisher/share/status_publisher/package.zsh'
+[10.745s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ros/chapt3/topic_practice_ws/src/install/status_publisher/share/colcon-core/packages/status_publisher)
+[10.762s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ros/chapt3/topic_practice_ws/src/build/status_display': CMAKE_PREFIX_PATH=/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces:/home/ros/chapt3/topic_practice_ws/src/install/status_display:/home/ros/chapt3/topic_practice_ws/src/install/status_publisher:/opt/ros/humble /usr/bin/cmake --build /home/ros/chapt3/topic_practice_ws/src/build/status_display -- -j2 -l2
+[12.849s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ros/chapt3/topic_practice_ws/src/build/status_display' returned '2': CMAKE_PREFIX_PATH=/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces:/home/ros/chapt3/topic_practice_ws/src/install/status_display:/home/ros/chapt3/topic_practice_ws/src/install/status_publisher:/opt/ros/humble /usr/bin/cmake --build /home/ros/chapt3/topic_practice_ws/src/build/status_display -- -j2 -l2
+[12.854s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(status_display)
+[12.855s] Level 1:colcon.colcon_core.environment:checking '/home/ros/chapt3/topic_practice_ws/src/install/status_display' for CMake module files
+[12.859s] Level 1:colcon.colcon_core.environment:checking '/home/ros/chapt3/topic_practice_ws/src/install/status_display' for CMake config files
+[12.864s] Level 1:colcon.colcon_core.shell:create_environment_hook('status_display', 'cmake_prefix_path')
+[12.864s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ros/chapt3/topic_practice_ws/src/install/status_display/share/status_display/hook/cmake_prefix_path.ps1'
+[12.866s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ros/chapt3/topic_practice_ws/src/install/status_display/share/status_display/hook/cmake_prefix_path.dsv'
+[12.867s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ros/chapt3/topic_practice_ws/src/install/status_display/share/status_display/hook/cmake_prefix_path.sh'
+[12.870s] Level 1:colcon.colcon_core.environment:checking '/home/ros/chapt3/topic_practice_ws/src/install/status_display/lib'
+[12.870s] Level 1:colcon.colcon_core.environment:checking '/home/ros/chapt3/topic_practice_ws/src/install/status_display/bin'
+[12.870s] Level 1:colcon.colcon_core.environment:checking '/home/ros/chapt3/topic_practice_ws/src/install/status_display/lib/pkgconfig/status_display.pc'
+[12.871s] Level 1:colcon.colcon_core.environment:checking '/home/ros/chapt3/topic_practice_ws/src/install/status_display/lib/python3.10/site-packages'
+[12.872s] Level 1:colcon.colcon_core.environment:checking '/home/ros/chapt3/topic_practice_ws/src/install/status_display/bin'
+[12.873s] INFO:colcon.colcon_core.shell:Creating package script '/home/ros/chapt3/topic_practice_ws/src/install/status_display/share/status_display/package.ps1'
+[12.879s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ros/chapt3/topic_practice_ws/src/install/status_display/share/status_display/package.dsv'
+[12.880s] INFO:colcon.colcon_core.shell:Creating package script '/home/ros/chapt3/topic_practice_ws/src/install/status_display/share/status_display/package.sh'
+[12.884s] INFO:colcon.colcon_core.shell:Creating package script '/home/ros/chapt3/topic_practice_ws/src/install/status_display/share/status_display/package.bash'
+[12.886s] INFO:colcon.colcon_core.shell:Creating package script '/home/ros/chapt3/topic_practice_ws/src/install/status_display/share/status_display/package.zsh'
+[12.889s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ros/chapt3/topic_practice_ws/src/install/status_display/share/colcon-core/packages/status_display)
+[12.900s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[12.901s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[12.901s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '2'
+[12.901s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[12.966s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[12.967s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[12.968s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[13.135s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[13.139s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ros/chapt3/topic_practice_ws/src/install/local_setup.ps1'
+[13.148s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/ros/chapt3/topic_practice_ws/src/install/_local_setup_util_ps1.py'
+[13.163s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ros/chapt3/topic_practice_ws/src/install/setup.ps1'
+[13.174s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ros/chapt3/topic_practice_ws/src/install/local_setup.sh'
+[13.181s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/ros/chapt3/topic_practice_ws/src/install/_local_setup_util_sh.py'
+[13.186s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ros/chapt3/topic_practice_ws/src/install/setup.sh'
+[13.195s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ros/chapt3/topic_practice_ws/src/install/local_setup.bash'
+[13.199s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ros/chapt3/topic_practice_ws/src/install/setup.bash'
+[13.203s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ros/chapt3/topic_practice_ws/src/install/local_setup.zsh'
+[13.205s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ros/chapt3/topic_practice_ws/src/install/setup.zsh'

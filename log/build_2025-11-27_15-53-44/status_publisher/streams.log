@@ -1,0 +1,22 @@
+[5.137s] Invoking command in '/home/ros/chapt3/topic_practice_ws/src/status_publisher': PYTHONPATH=/home/ros/chapt3/topic_practice_ws/src/build/status_publisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ros/chapt3/topic_practice_ws/src/install/status_publisher/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/status_publisher build --build-base /home/ros/chapt3/topic_practice_ws/src/build/status_publisher/build install --record /home/ros/chapt3/topic_practice_ws/src/build/status_publisher/install.log --single-version-externally-managed install_data
+[6.554s] running egg_info
+[6.568s] writing ../build/status_publisher/status_publisher.egg-info/PKG-INFO
+[6.568s] writing dependency_links to ../build/status_publisher/status_publisher.egg-info/dependency_links.txt
+[6.575s] writing entry points to ../build/status_publisher/status_publisher.egg-info/entry_points.txt
+[6.580s] writing requirements to ../build/status_publisher/status_publisher.egg-info/requires.txt
+[6.580s] writing top-level names to ../build/status_publisher/status_publisher.egg-info/top_level.txt
+[6.588s] reading manifest file '../build/status_publisher/status_publisher.egg-info/SOURCES.txt'
+[6.588s] adding license file 'LICENSE'
+[6.593s] writing manifest file '../build/status_publisher/status_publisher.egg-info/SOURCES.txt'
+[6.596s] running build
+[6.596s] running build_py
+[6.596s] running install
+[6.598s] running install_lib
+[6.604s] running install_data
+[6.604s] running install_egg_info
+[6.614s] removing '/home/ros/chapt3/topic_practice_ws/src/install/status_publisher/lib/python3.10/site-packages/status_publisher-0.0.0-py3.10.egg-info' (and everything under it)
+[6.623s] Copying ../build/status_publisher/status_publisher.egg-info to /home/ros/chapt3/topic_practice_ws/src/install/status_publisher/lib/python3.10/site-packages/status_publisher-0.0.0-py3.10.egg-info
+[6.632s] running install_scripts
+[6.744s] Installing sys_status_pub script to /home/ros/chapt3/topic_practice_ws/src/install/status_publisher/lib/status_publisher
+[6.749s] writing list of installed files to '/home/ros/chapt3/topic_practice_ws/src/build/status_publisher/install.log'
+[6.906s] Invoked command in '/home/ros/chapt3/topic_practice_ws/src/status_publisher' returned '0': PYTHONPATH=/home/ros/chapt3/topic_practice_ws/src/build/status_publisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ros/chapt3/topic_practice_ws/src/install/status_publisher/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/status_publisher build --build-base /home/ros/chapt3/topic_practice_ws/src/build/status_publisher/build install --record /home/ros/chapt3/topic_practice_ws/src/build/status_publisher/install.log --single-version-externally-managed install_data

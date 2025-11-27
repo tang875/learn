@@ -1,0 +1,15 @@
+[31mCMake Error at /usr/lib/x86_64-linux-gnu/cmake/Qt5/Qt5Config.cmake:28 (find_package):
+  Could not find a package configuration file provided by "Qt5widgets" with
+  any of the following names:
+
+    Qt5widgetsConfig.cmake
+    qt5widgets-config.cmake
+
+  Add the installation prefix of "Qt5widgets" to CMAKE_PREFIX_PATH or set
+  "Qt5widgets_DIR" to a directory containing one of the above files.  If
+  "Qt5widgets" provides a separate development package or SDK, be sure it has
+  been installed.
+Call Stack (most recent call first):
+  CMakeLists.txt:13 (find_package)
+
+[0m

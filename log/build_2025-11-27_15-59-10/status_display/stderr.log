@@ -1,0 +1,7 @@
+[01m[K/home/ros/chapt3/topic_practice_ws/src/status_display/src/hello_qt.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/home/ros/chapt3/topic_practice_ws/src/status_display/src/hello_qt.cpp:8:23:[m[K [01;31m[Kerror: [m[K‘[01m[KQSstring[m[K’ has not been declared
+    8 |     QString message = [01;31m[KQSstring[m[K::fromStdString("hello 流水qt");
+      |                       [01;31m[K^~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/hello_qt.dir/build.make:76：CMakeFiles/hello_qt.dir/src/hello_qt.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/hello_qt.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

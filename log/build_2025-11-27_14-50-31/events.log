@@ -1,0 +1,639 @@
+[0.000000] (-) TimerEvent: {}
+[0.007640] (status_interfaces) JobQueued: {'identifier': 'status_interfaces', 'dependencies': OrderedDict()}
+[0.008902] (status_publisher) JobQueued: {'identifier': 'status_publisher', 'dependencies': OrderedDict()}
+[0.011116] (status_interfaces) JobStarted: {'identifier': 'status_interfaces'}
+[0.047002] (status_publisher) JobStarted: {'identifier': 'status_publisher'}
+[0.132103] (status_interfaces) JobProgress: {'identifier': 'status_interfaces', 'progress': 'cmake'}
+[0.139396] (-) TimerEvent: {}
+[0.139745] (status_interfaces) Command: {'cmd': ['/usr/bin/cmake', '/home/ros/chapt3/topic_practice_ws/src/status_interfaces', '-DCMAKE_INSTALL_PREFIX=/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces'], 'cwd': '/home/ros/chapt3/topic_practice_ws/src/build/status_interfaces', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'ros'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '3'), ('LD_LIBRARY_PATH', '/home/ros/chapt3/topic_practice_ws/install/status_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/ros'), ('CHROME_DESKTOP', 'code-url-handler.desktop'), ('OLDPWD', '/home/ros/chapt3/topic_practice_ws'), ('TERM_PROGRAM_VERSION', '1.86.2'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('SYSTEMD_EXEC_PID', '1862'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/ros/chapt3/topic_practice_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'ros'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'ros'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ros-virtual-machine:@/tmp/.ICE-unix/1670,unix/ros-virtual-machine:/tmp/.ICE-unix/1670'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/b2d2aa1b_70c3_46d2_9000_c3e67e3a682f'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.TC0YG3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-8d4355a1e0.sock'), ('GNOME_TERMINAL_SERVICE', ':1.128'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/ros/chapt3/topic_practice_ws/install/status_interfaces:/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'Unity'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('NO_AT_BRIDGE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/ros/chapt3/topic_practice_ws/src/build/status_interfaces'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CLUTTER_IM_MODULE', 'fcitx'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ros/chapt3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/ros/chapt3/topic_practice_ws/install/status_interfaces:/opt/ros/humble')]), 'shell': False}
+[0.240490] (-) TimerEvent: {}
+[0.343355] (-) TimerEvent: {}
+[0.446566] (-) TimerEvent: {}
+[0.548446] (-) TimerEvent: {}
+[0.652450] (-) TimerEvent: {}
+[0.758369] (-) TimerEvent: {}
+[0.861365] (-) TimerEvent: {}
+[0.962372] (-) TimerEvent: {}
+[1.064668] (-) TimerEvent: {}
+[1.165712] (-) TimerEvent: {}
+[1.268411] (-) TimerEvent: {}
+[1.369851] (-) TimerEvent: {}
+[1.472034] (-) TimerEvent: {}
+[1.574872] (-) TimerEvent: {}
+[1.676167] (-) TimerEvent: {}
+[1.780742] (-) TimerEvent: {}
+[1.881582] (-) TimerEvent: {}
+[1.983471] (-) TimerEvent: {}
+[2.086304] (-) TimerEvent: {}
+[2.189913] (-) TimerEvent: {}
+[2.292322] (-) TimerEvent: {}
+[2.394902] (-) TimerEvent: {}
+[2.509771] (-) TimerEvent: {}
+[2.612213] (-) TimerEvent: {}
+[2.714200] (-) TimerEvent: {}
+[2.816248] (-) TimerEvent: {}
+[2.918222] (-) TimerEvent: {}
+[3.018788] (-) TimerEvent: {}
+[3.125679] (-) TimerEvent: {}
+[3.228857] (-) TimerEvent: {}
+[3.331660] (-) TimerEvent: {}
+[3.435968] (-) TimerEvent: {}
+[3.536958] (-) TimerEvent: {}
+[3.638894] (-) TimerEvent: {}
+[3.672737] (status_interfaces) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[3.739802] (-) TimerEvent: {}
+[3.844279] (-) TimerEvent: {}
+[3.945138] (-) TimerEvent: {}
+[4.049600] (-) TimerEvent: {}
+[4.123069] (status_publisher) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../build/status_publisher', 'build', '--build-base', '/home/ros/chapt3/topic_practice_ws/src/build/status_publisher/build', 'install', '--record', '/home/ros/chapt3/topic_practice_ws/src/build/status_publisher/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/ros/chapt3/topic_practice_ws/src/status_publisher', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'LANGUAGE': 'zh_CN:en', 'USER': 'ros', 'LC_TIME': 'zh_CN.UTF-8', 'XDG_SESSION_TYPE': 'wayland', 'GIT_ASKPASS': '/usr/share/code/resources/app/extensions/git/dist/askpass.sh', 'SHLVL': '3', 'LD_LIBRARY_PATH': '/home/ros/chapt3/topic_practice_ws/install/status_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/ros', 'CHROME_DESKTOP': 'code-url-handler.desktop', 'OLDPWD': '/home/ros/chapt3/topic_practice_ws', 'TERM_PROGRAM_VERSION': '1.86.2', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'VSCODE_GIT_ASKPASS_MAIN': '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js', 'LC_MONETARY': 'zh_CN.UTF-8', 'VSCODE_GIT_ASKPASS_NODE': '/usr/share/code/code', 'SYSTEMD_EXEC_PID': '1862', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/ros/chapt3/topic_practice_ws/install', 'ROS_DISTRO': 'humble', 'GTK_IM_MODULE': 'fcitx', 'LOGNAME': 'ros', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'ros', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/ros-virtual-machine:@/tmp/.ICE-unix/1670,unix/ros-virtual-machine:/tmp/.ICE-unix/1670', 'PAPERSIZE': 'a4', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'zh_CN.UTF-8', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/b2d2aa1b_70c3_46d2_9000_c3e67e3a682f', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':0', 'LANG': 'zh_CN.UTF-8', 'XDG_CURRENT_DESKTOP': 'Unity', 'LC_TELEPHONE': 'zh_CN.UTF-8', 'XMODIFIERS': '@im=fcitx', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.TC0YG3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-8d4355a1e0.sock', 'GNOME_TERMINAL_SERVICE': ':1.128', 'TERM_PROGRAM': 'vscode', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/ros/chapt3/topic_practice_ws/install/status_interfaces:/opt/ros/humble', 'ORIGINAL_XDG_CURRENT_DESKTOP': 'Unity', 'SHELL': '/bin/bash', 'LC_NAME': 'zh_CN.UTF-8', 'QT_ACCESSIBILITY': '1', 'NO_AT_BRIDGE': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'zh_CN.UTF-8', 'LC_IDENTIFICATION': 'zh_CN.UTF-8', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'QT_IM_MODULE': 'fcitx', 'PWD': '/home/ros/chapt3/topic_practice_ws/src/build/status_publisher', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CLUTTER_IM_MODULE': 'fcitx', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/ros/chapt3/topic_practice_ws/src/build/status_publisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ros/chapt3/topic_practice_ws/src/install/status_publisher/lib/python3.10/site-packages:/home/ros/chapt3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'LC_NUMERIC': 'zh_CN.UTF-8', 'LC_PAPER': 'zh_CN.UTF-8', 'COLCON': '1', 'VTE_VERSION': '6800', 'CMAKE_PREFIX_PATH': '/home/ros/chapt3/topic_practice_ws/install/status_interfaces'}, 'shell': False}
+[4.152650] (-) TimerEvent: {}
+[4.260236] (-) TimerEvent: {}
+[4.364748] (-) TimerEvent: {}
+[4.468376] (-) TimerEvent: {}
+[4.569792] (-) TimerEvent: {}
+[4.670757] (-) TimerEvent: {}
+[4.771406] (-) TimerEvent: {}
+[4.877181] (-) TimerEvent: {}
+[4.878930] (status_interfaces) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[4.931184] (status_interfaces) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[4.977439] (-) TimerEvent: {}
+[5.080291] (-) TimerEvent: {}
+[5.181320] (-) TimerEvent: {}
+[5.225806] (status_publisher) StdoutLine: {'line': b'running egg_info\n'}
+[5.229627] (status_publisher) StdoutLine: {'line': b'creating ../build/status_publisher/status_publisher.egg-info\n'}
+[5.233167] (status_publisher) StdoutLine: {'line': b'writing ../build/status_publisher/status_publisher.egg-info/PKG-INFO\n'}
+[5.246204] (status_publisher) StdoutLine: {'line': b'writing dependency_links to ../build/status_publisher/status_publisher.egg-info/dependency_links.txt\n'}
+[5.248904] (status_publisher) StdoutLine: {'line': b'writing entry points to ../build/status_publisher/status_publisher.egg-info/entry_points.txt\n'}
+[5.249530] (status_publisher) StdoutLine: {'line': b'writing requirements to ../build/status_publisher/status_publisher.egg-info/requires.txt\n'}
+[5.253069] (status_publisher) StdoutLine: {'line': b'writing top-level names to ../build/status_publisher/status_publisher.egg-info/top_level.txt\n'}
+[5.258893] (status_publisher) StdoutLine: {'line': b"writing manifest file '../build/status_publisher/status_publisher.egg-info/SOURCES.txt'\n"}
+[5.272410] (status_publisher) StdoutLine: {'line': b"reading manifest file '../build/status_publisher/status_publisher.egg-info/SOURCES.txt'\n"}
+[5.276075] (status_publisher) StdoutLine: {'line': b"adding license file 'LICENSE'\n"}
+[5.278863] (status_publisher) StdoutLine: {'line': b"writing manifest file '../build/status_publisher/status_publisher.egg-info/SOURCES.txt'\n"}
+[5.281164] (status_publisher) StdoutLine: {'line': b'running build\n'}
+[5.281391] (-) TimerEvent: {}
+[5.282609] (status_publisher) StdoutLine: {'line': b'running build_py\n'}
+[5.282843] (status_publisher) StdoutLine: {'line': b'creating /home/ros/chapt3/topic_practice_ws/src/build/status_publisher/build\n'}
+[5.286584] (status_publisher) StdoutLine: {'line': b'creating /home/ros/chapt3/topic_practice_ws/src/build/status_publisher/build/lib\n'}
+[5.288862] (status_publisher) StdoutLine: {'line': b'creating /home/ros/chapt3/topic_practice_ws/src/build/status_publisher/build/lib/status_publisher\n'}
+[5.292435] (status_publisher) StdoutLine: {'line': b'copying status_publisher/sys_status_pub.py -> /home/ros/chapt3/topic_practice_ws/src/build/status_publisher/build/lib/status_publisher\n'}
+[5.301233] (status_publisher) StdoutLine: {'line': b'copying status_publisher/__init__.py -> /home/ros/chapt3/topic_practice_ws/src/build/status_publisher/build/lib/status_publisher\n'}
+[5.307156] (status_publisher) StdoutLine: {'line': b'running install\n'}
+[5.315310] (status_publisher) StdoutLine: {'line': b'running install_lib\n'}
+[5.319922] (status_publisher) StdoutLine: {'line': b'creating /home/ros/chapt3/topic_practice_ws/src/install/status_publisher/lib/python3.10/site-packages/status_publisher\n'}
+[5.325286] (status_publisher) StdoutLine: {'line': b'copying /home/ros/chapt3/topic_practice_ws/src/build/status_publisher/build/lib/status_publisher/sys_status_pub.py -> /home/ros/chapt3/topic_practice_ws/src/install/status_publisher/lib/python3.10/site-packages/status_publisher\n'}
+[5.325474] (status_publisher) StdoutLine: {'line': b'copying /home/ros/chapt3/topic_practice_ws/src/build/status_publisher/build/lib/status_publisher/__init__.py -> /home/ros/chapt3/topic_practice_ws/src/install/status_publisher/lib/python3.10/site-packages/status_publisher\n'}
+[5.332522] (status_publisher) StdoutLine: {'line': b'byte-compiling /home/ros/chapt3/topic_practice_ws/src/install/status_publisher/lib/python3.10/site-packages/status_publisher/sys_status_pub.py to sys_status_pub.cpython-310.pyc\n'}
+[5.344485] (status_publisher) StdoutLine: {'line': b'byte-compiling /home/ros/chapt3/topic_practice_ws/src/install/status_publisher/lib/python3.10/site-packages/status_publisher/__init__.py to __init__.cpython-310.pyc\n'}
+[5.344811] (status_publisher) StdoutLine: {'line': b'running install_data\n'}
+[5.344970] (status_publisher) StdoutLine: {'line': b'creating /home/ros/chapt3/topic_practice_ws/src/install/status_publisher/share/ament_index\n'}
+[5.346533] (status_publisher) StdoutLine: {'line': b'creating /home/ros/chapt3/topic_practice_ws/src/install/status_publisher/share/ament_index/resource_index\n'}
+[5.346797] (status_publisher) StdoutLine: {'line': b'creating /home/ros/chapt3/topic_practice_ws/src/install/status_publisher/share/ament_index/resource_index/packages\n'}
+[5.346894] (status_publisher) StdoutLine: {'line': b'copying resource/status_publisher -> /home/ros/chapt3/topic_practice_ws/src/install/status_publisher/share/ament_index/resource_index/packages\n'}
+[5.357041] (status_publisher) StdoutLine: {'line': b'copying package.xml -> /home/ros/chapt3/topic_practice_ws/src/install/status_publisher/share/status_publisher\n'}
+[5.357434] (status_publisher) StdoutLine: {'line': b'running install_egg_info\n'}
+[5.366306] (status_publisher) StdoutLine: {'line': b'Copying ../build/status_publisher/status_publisher.egg-info to /home/ros/chapt3/topic_practice_ws/src/install/status_publisher/lib/python3.10/site-packages/status_publisher-0.0.0-py3.10.egg-info\n'}
+[5.383293] (-) TimerEvent: {}
+[5.402082] (status_publisher) StdoutLine: {'line': b'running install_scripts\n'}
+[5.483902] (-) TimerEvent: {}
+[5.534185] (status_publisher) StdoutLine: {'line': b'Installing sys_status_pub script to /home/ros/chapt3/topic_practice_ws/src/install/status_publisher/lib/status_publisher\n'}
+[5.542194] (status_publisher) StdoutLine: {'line': b"writing list of installed files to '/home/ros/chapt3/topic_practice_ws/src/build/status_publisher/install.log'\n"}
+[5.584913] (-) TimerEvent: {}
+[5.651556] (status_publisher) CommandEnded: {'returncode': 0}
+[5.686491] (-) TimerEvent: {}
+[5.779317] (status_publisher) JobEnded: {'identifier': 'status_publisher', 'rc': 0}
+[5.786914] (-) TimerEvent: {}
+[5.829931] (status_interfaces) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[5.867479] (status_interfaces) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[5.870289] (status_interfaces) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[5.872716] (status_interfaces) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[5.888219] (-) TimerEvent: {}
+[5.891244] (status_interfaces) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[5.988361] (-) TimerEvent: {}
+[6.089672] (-) TimerEvent: {}
+[6.191669] (-) TimerEvent: {}
+[6.195630] (status_interfaces) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[6.217804] (status_interfaces) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[6.221383] (status_interfaces) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[6.222165] (status_interfaces) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[6.270527] (status_interfaces) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[6.292089] (-) TimerEvent: {}
+[6.393701] (-) TimerEvent: {}
+[6.495662] (-) TimerEvent: {}
+[6.596205] (-) TimerEvent: {}
+[6.697665] (-) TimerEvent: {}
+[6.702849] (status_interfaces) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[6.797816] (-) TimerEvent: {}
+[6.901591] (-) TimerEvent: {}
+[7.002091] (-) TimerEvent: {}
+[7.066329] (status_interfaces) StdoutLine: {'line': b'-- Found builtin_interfaces: 1.2.2 (/opt/ros/humble/share/builtin_interfaces/cmake)\n'}
+[7.102222] (-) TimerEvent: {}
+[7.203160] (-) TimerEvent: {}
+[7.248646] (status_interfaces) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[7.266865] (status_interfaces) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[7.303670] (-) TimerEvent: {}
+[7.312845] (status_interfaces) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[7.373305] (status_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[7.403797] (-) TimerEvent: {}
+[7.446211] (status_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[7.494410] (status_interfaces) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[7.503965] (-) TimerEvent: {}
+[7.606358] (-) TimerEvent: {}
+[7.706941] (-) TimerEvent: {}
+[7.809487] (-) TimerEvent: {}
+[7.910392] (-) TimerEvent: {}
+[8.010810] (-) TimerEvent: {}
+[8.111689] (-) TimerEvent: {}
+[8.212220] (-) TimerEvent: {}
+[8.309148] (status_interfaces) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[8.313692] (-) TimerEvent: {}
+[8.415989] (-) TimerEvent: {}
+[8.516557] (-) TimerEvent: {}
+[8.617054] (-) TimerEvent: {}
+[8.719365] (-) TimerEvent: {}
+[8.820265] (-) TimerEvent: {}
+[8.923570] (-) TimerEvent: {}
+[9.024001] (-) TimerEvent: {}
+[9.126420] (-) TimerEvent: {}
+[9.226875] (-) TimerEvent: {}
+[9.327633] (-) TimerEvent: {}
+[9.428547] (-) TimerEvent: {}
+[9.452308] (status_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[9.528747] (-) TimerEvent: {}
+[9.630236] (-) TimerEvent: {}
+[9.733248] (-) TimerEvent: {}
+[9.836247] (-) TimerEvent: {}
+[9.918247] (status_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[9.936352] (-) TimerEvent: {}
+[10.013906] (status_interfaces) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") \n'}
+[10.028305] (status_interfaces) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[10.037217] (-) TimerEvent: {}
+[10.134279] (status_interfaces) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") \n'}
+[10.134530] (status_interfaces) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[10.134635] (status_interfaces) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[10.134745] (status_interfaces) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[10.138517] (-) TimerEvent: {}
+[10.208295] (status_interfaces) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[10.238667] (-) TimerEvent: {}
+[10.342294] (-) TimerEvent: {}
+[10.390015] (status_interfaces) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[10.443471] (-) TimerEvent: {}
+[10.516773] (status_interfaces) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[10.519811] (status_interfaces) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[10.539990] (status_interfaces) StdoutLine: {'line': b'-- Configuring done\n'}
+[10.546898] (-) TimerEvent: {}
+[10.649368] (-) TimerEvent: {}
+[10.750206] (-) TimerEvent: {}
+[10.807932] (status_interfaces) StdoutLine: {'line': b'-- Generating done\n'}
+[10.854331] (-) TimerEvent: {}
+[10.892720] (status_interfaces) StdoutLine: {'line': b'-- Build files have been written to: /home/ros/chapt3/topic_practice_ws/src/build/status_interfaces\n'}
+[10.917559] (status_interfaces) CommandEnded: {'returncode': 0}
+[10.926711] (status_interfaces) JobProgress: {'identifier': 'status_interfaces', 'progress': 'build'}
+[10.926793] (status_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/ros/chapt3/topic_practice_ws/src/build/status_interfaces', '--', '-j2', '-l2'], 'cwd': '/home/ros/chapt3/topic_practice_ws/src/build/status_interfaces', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'ros'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '3'), ('LD_LIBRARY_PATH', '/home/ros/chapt3/topic_practice_ws/install/status_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/ros'), ('CHROME_DESKTOP', 'code-url-handler.desktop'), ('OLDPWD', '/home/ros/chapt3/topic_practice_ws'), ('TERM_PROGRAM_VERSION', '1.86.2'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('SYSTEMD_EXEC_PID', '1862'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/ros/chapt3/topic_practice_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'ros'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'ros'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ros-virtual-machine:@/tmp/.ICE-unix/1670,unix/ros-virtual-machine:/tmp/.ICE-unix/1670'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/b2d2aa1b_70c3_46d2_9000_c3e67e3a682f'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.TC0YG3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-8d4355a1e0.sock'), ('GNOME_TERMINAL_SERVICE', ':1.128'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/ros/chapt3/topic_practice_ws/install/status_interfaces:/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'Unity'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('NO_AT_BRIDGE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/ros/chapt3/topic_practice_ws/src/build/status_interfaces'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CLUTTER_IM_MODULE', 'fcitx'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ros/chapt3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/ros/chapt3/topic_practice_ws/install/status_interfaces:/opt/ros/humble')]), 'shell': False}
+[10.956180] (-) TimerEvent: {}
+[11.058178] (-) TimerEvent: {}
+[11.158553] (-) TimerEvent: {}
+[11.173319] (status_interfaces) StdoutLine: {'line': b'[  3%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[11.259018] (-) TimerEvent: {}
+[11.361219] (-) TimerEvent: {}
+[11.461722] (-) TimerEvent: {}
+[11.562143] (-) TimerEvent: {}
+[11.662679] (-) TimerEvent: {}
+[11.764377] (-) TimerEvent: {}
+[11.864829] (-) TimerEvent: {}
+[11.966806] (-) TimerEvent: {}
+[12.067717] (-) TimerEvent: {}
+[12.169479] (-) TimerEvent: {}
+[12.224723] (status_interfaces) StdoutLine: {'line': b'[  3%] Built target status_interfaces__cpp\n'}
+[12.271239] (-) TimerEvent: {}
+[12.317043] (status_interfaces) StdoutLine: {'line': b'[  6%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[12.371348] (-) TimerEvent: {}
+[12.471751] (-) TimerEvent: {}
+[12.572314] (-) TimerEvent: {}
+[12.675613] (-) TimerEvent: {}
+[12.776175] (-) TimerEvent: {}
+[12.878210] (-) TimerEvent: {}
+[12.980286] (-) TimerEvent: {}
+[13.082328] (-) TimerEvent: {}
+[13.182811] (-) TimerEvent: {}
+[13.289180] (-) TimerEvent: {}
+[13.390659] (-) TimerEvent: {}
+[13.491562] (-) TimerEvent: {}
+[13.508456] (status_interfaces) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding C object CMakeFiles/status_interfaces__rosidl_generator_c.dir/rosidl_generator_c/status_interfaces/msg/detail/system_status__functions.c.o\x1b[0m\n'}
+[13.591726] (-) TimerEvent: {}
+[13.695416] (-) TimerEvent: {}
+[13.797210] (-) TimerEvent: {}
+[13.883293] (status_interfaces) StdoutLine: {'line': b'[ 12%] \x1b[32m\x1b[1mLinking C shared library libstatus_interfaces__rosidl_generator_c.so\x1b[0m\n'}
+[13.897375] (-) TimerEvent: {}
+[13.998572] (-) TimerEvent: {}
+[14.020294] (status_interfaces) StdoutLine: {'line': b'[ 12%] Built target status_interfaces__rosidl_generator_c\n'}
+[14.098704] (-) TimerEvent: {}
+[14.130207] (status_interfaces) StdoutLine: {'line': b'[ 12%] Built target ament_cmake_python_copy_status_interfaces\n'}
+[14.175396] (status_interfaces) StdoutLine: {'line': b'[ 16%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[14.198857] (-) TimerEvent: {}
+[14.300027] (-) TimerEvent: {}
+[14.406510] (-) TimerEvent: {}
+[14.509568] (-) TimerEvent: {}
+[14.609970] (-) TimerEvent: {}
+[14.711234] (-) TimerEvent: {}
+[14.812186] (-) TimerEvent: {}
+[14.913933] (-) TimerEvent: {}
+[15.014379] (-) TimerEvent: {}
+[15.099047] (status_interfaces) StdoutLine: {'line': b'[ 19%] \x1b[32mBuilding CXX object CMakeFiles/status_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/status_interfaces/msg/system_status__type_support.cpp.o\x1b[0m\n'}
+[15.116232] (-) TimerEvent: {}
+[15.217907] (-) TimerEvent: {}
+[15.323061] (-) TimerEvent: {}
+[15.423741] (-) TimerEvent: {}
+[15.525812] (-) TimerEvent: {}
+[15.628332] (-) TimerEvent: {}
+[15.731695] (-) TimerEvent: {}
+[15.833153] (-) TimerEvent: {}
+[15.935416] (-) TimerEvent: {}
+[16.038230] (-) TimerEvent: {}
+[16.139012] (-) TimerEvent: {}
+[16.239651] (-) TimerEvent: {}
+[16.341274] (-) TimerEvent: {}
+[16.442300] (status_interfaces) StdoutLine: {'line': b'[ 22%] \x1b[32m\x1b[1mLinking CXX shared library libstatus_interfaces__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[16.442896] (-) TimerEvent: {}
+[16.544068] (-) TimerEvent: {}
+[16.562275] (status_interfaces) StdoutLine: {'line': b'[ 22%] Built target status_interfaces__rosidl_typesupport_cpp\n'}
+[16.594732] (status_interfaces) StdoutLine: {'line': b'[ 25%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[16.646297] (-) TimerEvent: {}
+[16.748671] (-) TimerEvent: {}
+[16.849600] (-) TimerEvent: {}
+[16.951203] (-) TimerEvent: {}
+[17.053218] (-) TimerEvent: {}
+[17.155071] (-) TimerEvent: {}
+[17.255940] (-) TimerEvent: {}
+[17.357644] (-) TimerEvent: {}
+[17.458302] (-) TimerEvent: {}
+[17.464892] (status_interfaces) StdoutLine: {'line': b'[ 29%] \x1b[32mBuilding CXX object CMakeFiles/status_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/status_interfaces/msg/detail/system_status__type_support_c.cpp.o\x1b[0m\n'}
+[17.558640] (-) TimerEvent: {}
+[17.659243] (-) TimerEvent: {}
+[17.759818] (-) TimerEvent: {}
+[17.860742] (-) TimerEvent: {}
+[17.961717] (-) TimerEvent: {}
+[18.064241] (-) TimerEvent: {}
+[18.165276] (-) TimerEvent: {}
+[18.267059] (-) TimerEvent: {}
+[18.368887] (-) TimerEvent: {}
+[18.470363] (-) TimerEvent: {}
+[18.570774] (-) TimerEvent: {}
+[18.627847] (status_interfaces) StdoutLine: {'line': b'[ 32%] \x1b[32m\x1b[1mLinking CXX shared library libstatus_interfaces__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[18.671515] (-) TimerEvent: {}
+[18.772458] (-) TimerEvent: {}
+[18.873991] (-) TimerEvent: {}
+[18.914592] (status_interfaces) StdoutLine: {'line': b'[ 32%] Built target status_interfaces__rosidl_typesupport_fastrtps_c\n'}
+[18.949610] (status_interfaces) StdoutLine: {'line': b'[ 35%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[18.974207] (-) TimerEvent: {}
+[19.075092] (-) TimerEvent: {}
+[19.176374] (-) TimerEvent: {}
+[19.276951] (-) TimerEvent: {}
+[19.377622] (-) TimerEvent: {}
+[19.480343] (-) TimerEvent: {}
+[19.582272] (-) TimerEvent: {}
+[19.683432] (-) TimerEvent: {}
+[19.787329] (-) TimerEvent: {}
+[19.796142] (status_interfaces) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding CXX object CMakeFiles/status_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/status_interfaces/msg/detail/dds_fastrtps/system_status__type_support.cpp.o\x1b[0m\n'}
+[19.889237] (-) TimerEvent: {}
+[19.991208] (-) TimerEvent: {}
+[20.091939] (-) TimerEvent: {}
+[20.192420] (-) TimerEvent: {}
+[20.295004] (-) TimerEvent: {}
+[20.395780] (-) TimerEvent: {}
+[20.499885] (-) TimerEvent: {}
+[20.601499] (-) TimerEvent: {}
+[20.702208] (-) TimerEvent: {}
+[20.806182] (-) TimerEvent: {}
+[20.907136] (-) TimerEvent: {}
+[21.009238] (-) TimerEvent: {}
+[21.115868] (-) TimerEvent: {}
+[21.217716] (-) TimerEvent: {}
+[21.319383] (-) TimerEvent: {}
+[21.424489] (-) TimerEvent: {}
+[21.525068] (-) TimerEvent: {}
+[21.626697] (-) TimerEvent: {}
+[21.732011] (-) TimerEvent: {}
+[21.832824] (status_interfaces) StdoutLine: {'line': b'[ 41%] \x1b[32m\x1b[1mLinking CXX shared library libstatus_interfaces__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[21.833529] (-) TimerEvent: {}
+[21.934933] (-) TimerEvent: {}
+[22.037279] (-) TimerEvent: {}
+[22.137828] (-) TimerEvent: {}
+[22.149236] (status_interfaces) StdoutLine: {'line': b'[ 41%] Built target status_interfaces__rosidl_typesupport_fastrtps_cpp\n'}
+[22.212291] (status_interfaces) StdoutLine: {'line': b'[ 45%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[22.241749] (-) TimerEvent: {}
+[22.342711] (-) TimerEvent: {}
+[22.446801] (-) TimerEvent: {}
+[22.547337] (-) TimerEvent: {}
+[22.649398] (-) TimerEvent: {}
+[22.749871] (-) TimerEvent: {}
+[22.854198] (-) TimerEvent: {}
+[22.954809] (-) TimerEvent: {}
+[23.055591] (-) TimerEvent: {}
+[23.158461] (-) TimerEvent: {}
+[23.264511] (-) TimerEvent: {}
+[23.365617] (-) TimerEvent: {}
+[23.434666] (status_interfaces) StdoutLine: {'line': b'[ 48%] \x1b[32mBuilding C object CMakeFiles/status_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/status_interfaces/msg/detail/system_status__type_support.c.o\x1b[0m\n'}
+[23.465841] (-) TimerEvent: {}
+[23.571260] (-) TimerEvent: {}
+[23.615701] (status_interfaces) StdoutLine: {'line': b'[ 51%] \x1b[32m\x1b[1mLinking C shared library libstatus_interfaces__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[23.671438] (-) TimerEvent: {}
+[23.772315] (-) TimerEvent: {}
+[23.805158] (status_interfaces) StdoutLine: {'line': b'[ 51%] Built target status_interfaces__rosidl_typesupport_introspection_c\n'}
+[23.869656] (status_interfaces) StdoutLine: {'line': b'[ 54%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[23.872893] (-) TimerEvent: {}
+[23.976206] (-) TimerEvent: {}
+[24.078374] (-) TimerEvent: {}
+[24.183521] (-) TimerEvent: {}
+[24.284245] (-) TimerEvent: {}
+[24.385467] (-) TimerEvent: {}
+[24.487071] (-) TimerEvent: {}
+[24.589033] (-) TimerEvent: {}
+[24.691165] (-) TimerEvent: {}
+[24.794768] (-) TimerEvent: {}
+[24.897194] (-) TimerEvent: {}
+[25.000263] (-) TimerEvent: {}
+[25.104204] (-) TimerEvent: {}
+[25.204730] (-) TimerEvent: {}
+[25.308262] (-) TimerEvent: {}
+[25.322373] (status_interfaces) StdoutLine: {'line': b'[ 58%] \x1b[32mBuilding CXX object CMakeFiles/status_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/status_interfaces/msg/system_status__type_support.cpp.o\x1b[0m\n'}
+[25.410275] (-) TimerEvent: {}
+[25.514486] (-) TimerEvent: {}
+[25.516230] (status_interfaces) StdoutLine: {'line': b'[ 61%] \x1b[32m\x1b[1mLinking CXX shared library libstatus_interfaces__rosidl_typesupport_c.so\x1b[0m\n'}
+[25.615066] (-) TimerEvent: {}
+[25.716844] (-) TimerEvent: {}
+[25.742428] (status_interfaces) StdoutLine: {'line': b'[ 61%] Built target status_interfaces__rosidl_typesupport_c\n'}
+[25.820180] (-) TimerEvent: {}
+[25.822221] (status_interfaces) StdoutLine: {'line': b'[ 64%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[25.921198] (-) TimerEvent: {}
+[26.023164] (-) TimerEvent: {}
+[26.123609] (-) TimerEvent: {}
+[26.228770] (-) TimerEvent: {}
+[26.329201] (-) TimerEvent: {}
+[26.429846] (-) TimerEvent: {}
+[26.534497] (-) TimerEvent: {}
+[26.635010] (-) TimerEvent: {}
+[26.735401] (-) TimerEvent: {}
+[26.836026] (-) TimerEvent: {}
+[26.934145] (status_interfaces) StdoutLine: {'line': b'[ 67%] \x1b[32mBuilding CXX object CMakeFiles/status_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/status_interfaces/msg/detail/system_status__type_support.cpp.o\x1b[0m\n'}
+[26.937213] (-) TimerEvent: {}
+[27.039001] (-) TimerEvent: {}
+[27.140013] (-) TimerEvent: {}
+[27.241649] (-) TimerEvent: {}
+[27.344364] (-) TimerEvent: {}
+[27.444980] (-) TimerEvent: {}
+[27.546439] (-) TimerEvent: {}
+[27.649188] (-) TimerEvent: {}
+[27.752461] (-) TimerEvent: {}
+[27.854599] (-) TimerEvent: {}
+[27.955162] (-) TimerEvent: {}
+[28.056302] (-) TimerEvent: {}
+[28.157023] (-) TimerEvent: {}
+[28.262794] (-) TimerEvent: {}
+[28.363228] (-) TimerEvent: {}
+[28.464320] (-) TimerEvent: {}
+[28.564908] (-) TimerEvent: {}
+[28.665828] (-) TimerEvent: {}
+[28.769773] (-) TimerEvent: {}
+[28.870412] (-) TimerEvent: {}
+[28.971441] (-) TimerEvent: {}
+[29.074803] (-) TimerEvent: {}
+[29.175828] (-) TimerEvent: {}
+[29.278668] (-) TimerEvent: {}
+[29.380405] (-) TimerEvent: {}
+[29.481834] (-) TimerEvent: {}
+[29.583036] (-) TimerEvent: {}
+[29.684444] (-) TimerEvent: {}
+[29.784890] (-) TimerEvent: {}
+[29.887573] (-) TimerEvent: {}
+[29.988730] (-) TimerEvent: {}
+[30.091842] (-) TimerEvent: {}
+[30.194429] (-) TimerEvent: {}
+[30.295073] (-) TimerEvent: {}
+[30.397252] (-) TimerEvent: {}
+[30.499900] (-) TimerEvent: {}
+[30.602544] (-) TimerEvent: {}
+[30.616169] (status_interfaces) StdoutLine: {'line': b'[ 70%] \x1b[32m\x1b[1mLinking CXX shared library libstatus_interfaces__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[30.704189] (-) TimerEvent: {}
+[30.805252] (-) TimerEvent: {}
+[30.893890] (status_interfaces) StdoutLine: {'line': b'[ 70%] Built target status_interfaces__rosidl_typesupport_introspection_cpp\n'}
+[30.907545] (-) TimerEvent: {}
+[31.013771] (-) TimerEvent: {}
+[31.114273] (-) TimerEvent: {}
+[31.216280] (-) TimerEvent: {}
+[31.318584] (-) TimerEvent: {}
+[31.419806] (-) TimerEvent: {}
+[31.522324] (-) TimerEvent: {}
+[31.622689] (-) TimerEvent: {}
+[31.724268] (-) TimerEvent: {}
+[31.826206] (-) TimerEvent: {}
+[31.892174] (status_interfaces) StdoutLine: {'line': b'running egg_info\n'}
+[31.893740] (status_interfaces) StdoutLine: {'line': b'creating status_interfaces.egg-info\n'}
+[31.893926] (status_interfaces) StdoutLine: {'line': b'writing status_interfaces.egg-info/PKG-INFO\n'}
+[31.895342] (status_interfaces) StdoutLine: {'line': b'writing dependency_links to status_interfaces.egg-info/dependency_links.txt\n'}
+[31.899623] (status_interfaces) StdoutLine: {'line': b'writing top-level names to status_interfaces.egg-info/top_level.txt\n'}
+[31.899921] (status_interfaces) StdoutLine: {'line': b"writing manifest file 'status_interfaces.egg-info/SOURCES.txt'\n"}
+[31.902261] (status_interfaces) StdoutLine: {'line': b"reading manifest file 'status_interfaces.egg-info/SOURCES.txt'\n"}
+[31.904228] (status_interfaces) StdoutLine: {'line': b"writing manifest file 'status_interfaces.egg-info/SOURCES.txt'\n"}
+[31.926350] (-) TimerEvent: {}
+[32.011063] (status_interfaces) StdoutLine: {'line': b'[ 70%] Built target ament_cmake_python_build_status_interfaces_egg\n'}
+[32.028367] (-) TimerEvent: {}
+[32.090137] (status_interfaces) StdoutLine: {'line': b'[ 70%] Built target status_interfaces\n'}
+[32.129155] (-) TimerEvent: {}
+[32.185219] (status_interfaces) StdoutLine: {'line': b'[ 74%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[32.230243] (-) TimerEvent: {}
+[32.332155] (-) TimerEvent: {}
+[32.435136] (-) TimerEvent: {}
+[32.538506] (-) TimerEvent: {}
+[32.640237] (-) TimerEvent: {}
+[32.740738] (-) TimerEvent: {}
+[32.843032] (-) TimerEvent: {}
+[32.946692] (-) TimerEvent: {}
+[33.047204] (-) TimerEvent: {}
+[33.151165] (-) TimerEvent: {}
+[33.252591] (-) TimerEvent: {}
+[33.355383] (-) TimerEvent: {}
+[33.457914] (-) TimerEvent: {}
+[33.559799] (-) TimerEvent: {}
+[33.661273] (-) TimerEvent: {}
+[33.762792] (status_interfaces) StdoutLine: {'line': b'[ 74%] Built target status_interfaces__py\n'}
+[33.763173] (-) TimerEvent: {}
+[33.866756] (-) TimerEvent: {}
+[33.874824] (status_interfaces) StdoutLine: {'line': b'[ 77%] \x1b[32mBuilding C object CMakeFiles/status_interfaces__rosidl_generator_py.dir/rosidl_generator_py/status_interfaces/msg/_system_status_s.c.o\x1b[0m\n'}
+[33.966888] (-) TimerEvent: {}
+[34.068303] (-) TimerEvent: {}
+[34.169307] (-) TimerEvent: {}
+[34.270927] (-) TimerEvent: {}
+[34.373643] (-) TimerEvent: {}
+[34.387920] (status_interfaces) StdoutLine: {'line': b'[ 80%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/status_interfaces/libstatus_interfaces__rosidl_generator_py.so\x1b[0m\n'}
+[34.475227] (-) TimerEvent: {}
+[34.540309] (status_interfaces) StdoutLine: {'line': b'[ 80%] Built target status_interfaces__rosidl_generator_py\n'}
+[34.576599] (-) TimerEvent: {}
+[34.615209] (status_interfaces) StdoutLine: {'line': b'[ 83%] \x1b[32mBuilding C object CMakeFiles/status_interfaces__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/status_interfaces/_status_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[34.678289] (-) TimerEvent: {}
+[34.782020] (-) TimerEvent: {}
+[34.884913] (-) TimerEvent: {}
+[34.892844] (status_interfaces) StdoutLine: {'line': b'[ 87%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/status_interfaces/status_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[34.985323] (-) TimerEvent: {}
+[34.989373] (status_interfaces) StdoutLine: {'line': b'[ 87%] Built target status_interfaces__rosidl_typesupport_fastrtps_c__pyext\n'}
+[35.079386] (status_interfaces) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding C object CMakeFiles/status_interfaces__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/status_interfaces/_status_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[35.086214] (-) TimerEvent: {}
+[35.190506] (-) TimerEvent: {}
+[35.292388] (-) TimerEvent: {}
+[35.375777] (status_interfaces) StdoutLine: {'line': b'[ 93%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/status_interfaces/status_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[35.394174] (-) TimerEvent: {}
+[35.497260] (-) TimerEvent: {}
+[35.598635] (-) TimerEvent: {}
+[35.615324] (status_interfaces) StdoutLine: {'line': b'[ 93%] Built target status_interfaces__rosidl_typesupport_introspection_c__pyext\n'}
+[35.686053] (status_interfaces) StdoutLine: {'line': b'[ 96%] \x1b[32mBuilding C object CMakeFiles/status_interfaces__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/status_interfaces/_status_interfaces_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[35.698820] (-) TimerEvent: {}
+[35.799452] (-) TimerEvent: {}
+[35.901499] (-) TimerEvent: {}
+[36.002208] (-) TimerEvent: {}
+[36.104066] (-) TimerEvent: {}
+[36.121705] (status_interfaces) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/status_interfaces/status_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[36.204215] (-) TimerEvent: {}
+[36.250662] (status_interfaces) StdoutLine: {'line': b'[100%] Built target status_interfaces__rosidl_typesupport_c__pyext\n'}
+[36.299413] (status_interfaces) CommandEnded: {'returncode': 0}
+[36.304921] (status_interfaces) JobProgress: {'identifier': 'status_interfaces', 'progress': 'install'}
+[36.305015] (-) TimerEvent: {}
+[36.357364] (status_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/ros/chapt3/topic_practice_ws/src/build/status_interfaces'], 'cwd': '/home/ros/chapt3/topic_practice_ws/src/build/status_interfaces', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'ros'), ('LC_TIME', 'zh_CN.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '3'), ('LD_LIBRARY_PATH', '/home/ros/chapt3/topic_practice_ws/install/status_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/ros'), ('CHROME_DESKTOP', 'code-url-handler.desktop'), ('OLDPWD', '/home/ros/chapt3/topic_practice_ws'), ('TERM_PROGRAM_VERSION', '1.86.2'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('SYSTEMD_EXEC_PID', '1862'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/ros/chapt3/topic_practice_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'ros'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'ros'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/ros-virtual-machine:@/tmp/.ICE-unix/1670,unix/ros-virtual-machine:/tmp/.ICE-unix/1670'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/b2d2aa1b_70c3_46d2_9000_c3e67e3a682f'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=fcitx'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.TC0YG3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-8d4355a1e0.sock'), ('GNOME_TERMINAL_SERVICE', ':1.128'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/ros/chapt3/topic_practice_ws/install/status_interfaces:/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'Unity'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('NO_AT_BRIDGE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/ros/chapt3/topic_practice_ws/src/build/status_interfaces'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CLUTTER_IM_MODULE', 'fcitx'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/ros/chapt3/topic_practice_ws/install/status_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/ros/chapt3/topic_practice_ws/install/status_interfaces:/opt/ros/humble')]), 'shell': False}
+[36.405673] (-) TimerEvent: {}
+[36.407927] (status_interfaces) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[36.408913] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/ament_index/resource_index/rosidl_interfaces/status_interfaces\n'}
+[36.410532] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/include/status_interfaces/status_interfaces\n'}
+[36.411476] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/include/status_interfaces/status_interfaces/msg\n'}
+[36.411726] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail\n'}
+[36.414357] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__functions.c\n'}
+[36.414651] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__struct.h\n'}
+[36.414899] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__functions.h\n'}
+[36.415351] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__type_support.h\n'}
+[36.415577] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/include/status_interfaces/status_interfaces/msg/system_status.h\n'}
+[36.420778] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/include/status_interfaces/status_interfaces/msg/rosidl_generator_c__visibility_control.h\n'}
+[36.422415] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/environment/library_path.sh\n'}
+[36.422659] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/environment/library_path.dsv\n'}
+[36.422834] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/lib/libstatus_interfaces__rosidl_generator_c.so\n'}
+[36.422998] (status_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/lib/libstatus_interfaces__rosidl_generator_c.so" to ""\n'}
+[36.424730] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/include/status_interfaces/status_interfaces\n'}
+[36.426286] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/include/status_interfaces/status_interfaces/msg\n'}
+[36.426395] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/include/status_interfaces/status_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[36.426518] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail\n'}
+[36.426713] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__rosidl_typesupport_fastrtps_c.h\n'}
+[36.426882] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_fastrtps_c.so\n'}
+[36.427170] (status_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[36.427389] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/include/status_interfaces/status_interfaces\n'}
+[36.427573] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/include/status_interfaces/status_interfaces/msg\n'}
+[36.427720] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail\n'}
+[36.429223] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__struct.hpp\n'}
+[36.429485] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__type_support.hpp\n'}
+[36.429682] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__builder.hpp\n'}
+[36.432253] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__traits.hpp\n'}
+[36.432485] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/include/status_interfaces/status_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[36.435972] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/include/status_interfaces/status_interfaces/msg/system_status.hpp\n'}
+[36.436328] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/include/status_interfaces/status_interfaces\n'}
+[36.436425] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/include/status_interfaces/status_interfaces/msg\n'}
+[36.436536] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail\n'}
+[36.436612] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[36.436683] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/dds_fastrtps\n'}
+[36.436754] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/include/status_interfaces/status_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[36.436823] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_fastrtps_cpp.so\n'}
+[36.436891] (status_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[36.436960] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/include/status_interfaces/status_interfaces\n'}
+[36.437028] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/include/status_interfaces/status_interfaces/msg\n'}
+[36.437124] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail\n'}
+[36.437201] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__rosidl_typesupport_introspection_c.h\n'}
+[36.439308] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__type_support.c\n'}
+[36.439686] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/include/status_interfaces/status_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[36.439978] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_introspection_c.so\n'}
+[36.446605] (status_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_introspection_c.so" to ""\n'}
+[36.446841] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_c.so\n'}
+[36.446929] (status_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_c.so" to ""\n'}
+[36.447018] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/include/status_interfaces/status_interfaces\n'}
+[36.447154] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/include/status_interfaces/status_interfaces/msg\n'}
+[36.447333] (status_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail\n'}
+[36.449181] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__type_support.cpp\n'}
+[36.449557] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/include/status_interfaces/status_interfaces/msg/detail/system_status__rosidl_typesupport_introspection_cpp.hpp\n'}
+[36.449730] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_introspection_cpp.so\n'}
+[36.452370] (status_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[36.454958] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_cpp.so\n'}
+[36.456770] (status_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/lib/libstatus_interfaces__rosidl_typesupport_cpp.so" to ""\n'}
+[36.458703] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/environment/pythonpath.sh\n'}
+[36.458935] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/environment/pythonpath.dsv\n'}
+[36.461231] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces-0.0.0-py3.10.egg-info\n'}
+[36.463388] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces-0.0.0-py3.10.egg-info/PKG-INFO\n'}
+[36.463722] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces-0.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[36.464041] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces-0.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[36.465504] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces-0.0.0-py3.10.egg-info/top_level.txt\n'}
+[36.468218] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces\n'}
+[36.468549] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg\n'}
+[36.470212] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg/_system_status.py\n'}
+[36.470488] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg/_system_status_s.c\n'}
+[36.472417] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg/__init__.py\n'}
+[36.473177] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[36.473401] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/_status_interfaces_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[36.476171] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/_status_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[36.476464] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/libstatus_interfaces__rosidl_generator_py.so\n'}
+[36.476629] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/__init__.py\n'}
+[36.477799] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/_status_interfaces_s.ep.rosidl_typesupport_c.c\n'}
+[36.479236] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[36.479369] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[36.506377] (-) TimerEvent: {}
+[36.597260] (status_interfaces) StdoutLine: {'line': b"Listing '/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces'...\n"}
+[36.597685] (status_interfaces) StdoutLine: {'line': b"Compiling '/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/__init__.py'...\n"}
+[36.597877] (status_interfaces) StdoutLine: {'line': b"Listing '/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg'...\n"}
+[36.598025] (status_interfaces) StdoutLine: {'line': b"Compiling '/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg/__init__.py'...\n"}
+[36.598251] (status_interfaces) StdoutLine: {'line': b"Compiling '/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/msg/_system_status.py'...\n"}
+[36.610867] (-) TimerEvent: {}
+[36.613906] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[36.616416] (status_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[36.616700] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[36.616927] (status_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[36.617579] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[36.618504] (status_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/local/lib/python3.10/dist-packages/status_interfaces/status_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[36.620136] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/lib/libstatus_interfaces__rosidl_generator_py.so\n'}
+[36.620458] (status_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/lib/libstatus_interfaces__rosidl_generator_py.so" to ""\n'}
+[36.622183] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/msg/SystemStatus.idl\n'}
+[36.622569] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/msg/SystemStatus.msg\n'}
+[36.623626] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/ament_index/resource_index/package_run_dependencies/status_interfaces\n'}
+[36.625865] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/ament_index/resource_index/parent_prefix_path/status_interfaces\n'}
+[36.627410] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/environment/ament_prefix_path.sh\n'}
+[36.627604] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/environment/ament_prefix_path.dsv\n'}
+[36.628006] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/environment/path.sh\n'}
+[36.630165] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/environment/path.dsv\n'}
+[36.630317] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/local_setup.bash\n'}
+[36.632128] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/local_setup.sh\n'}
+[36.632587] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/local_setup.zsh\n'}
+[36.632678] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/local_setup.dsv\n'}
+[36.632827] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/package.dsv\n'}
+[36.633457] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/ament_index/resource_index/packages/status_interfaces\n'}
+[36.634768] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_generator_cExport.cmake\n'}
+[36.635473] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_generator_cExport-noconfig.cmake\n'}
+[36.637657] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[36.637799] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[36.639011] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_generator_cppExport.cmake\n'}
+[36.642907] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[36.643108] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[36.645363] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_introspection_cExport.cmake\n'}
+[36.645723] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[36.647568] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_cExport.cmake\n'}
+[36.647796] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[36.647885] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[36.648171] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[36.649166] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_cppExport.cmake\n'}
+[36.650499] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/cmake/status_interfaces__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[36.650878] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_generator_pyExport.cmake\n'}
+[36.654178] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/cmake/export_status_interfaces__rosidl_generator_pyExport-noconfig.cmake\n'}
+[36.654471] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/cmake/rosidl_cmake-extras.cmake\n'}
+[36.655410] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[36.657306] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[36.661357] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[36.661540] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[36.663170] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[36.663409] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[36.663519] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/cmake/status_interfacesConfig.cmake\n'}
+[36.664007] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/cmake/status_interfacesConfig-version.cmake\n'}
+[36.667142] (status_interfaces) StdoutLine: {'line': b'-- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/package.xml\n'}
+[36.678545] (status_interfaces) CommandEnded: {'returncode': 0}
+[36.712152] (-) TimerEvent: {}
+[36.757919] (status_interfaces) JobEnded: {'identifier': 'status_interfaces', 'rc': 0}
+[36.761486] (-) EventReactorShutdown: {}

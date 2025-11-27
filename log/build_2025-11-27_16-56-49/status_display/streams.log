@@ -1,0 +1,50 @@
+[0.045s] Invoking command in '/home/ros/chapt3/topic_practice_ws/src/build/status_display': CMAKE_PREFIX_PATH=/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces:/home/ros/chapt3/topic_practice_ws/src/install/status_display:/home/ros/chapt3/topic_practice_ws/src/install/status_publisher:/opt/ros/humble /usr/bin/cmake --build /home/ros/chapt3/topic_practice_ws/src/build/status_display -- -j2 -l2
+[0.148s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.658s] -- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)
+[0.751s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.760s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.780s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.810s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.851s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.972s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.974s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.276s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.448s] -- Found status_interfaces: 0.0.0 (/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces/share/status_interfaces/cmake)
+[1.522s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.811s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.813s] -- Configured cppcheck include dirs: 
+[1.814s] -- Configured cppcheck exclude dirs and/or files: 
+[1.817s] -- Added test 'lint_cmake' to check CMake code style
+[1.821s] -- Added test 'uncrustify' to check C / C++ code style
+[1.824s] -- Configured uncrustify additional arguments: 
+[1.826s] -- Added test 'xmllint' to check XML markup files
+[1.834s] -- Configuring done
+[1.925s] -- Generating done
+[1.948s] -- Build files have been written to: /home/ros/chapt3/topic_practice_ws/src/build/status_display
+[2.050s] [35m[1mConsolidate compiler generated dependencies of target hello_qt[0m
+[2.106s] [ 50%] Built target hello_qt
+[2.180s] [ 75%] [32mBuilding CXX object CMakeFiles/sys_status_display.dir/src/sys_status_display.cpp.o[0m
+[38.738s] [100%] [32m[1mLinking CXX executable sys_status_display[0m
+[41.479s] [100%] Built target sys_status_display
+[41.521s] Invoked command in '/home/ros/chapt3/topic_practice_ws/src/build/status_display' returned '0': CMAKE_PREFIX_PATH=/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces:/home/ros/chapt3/topic_practice_ws/src/install/status_display:/home/ros/chapt3/topic_practice_ws/src/install/status_publisher:/opt/ros/humble /usr/bin/cmake --build /home/ros/chapt3/topic_practice_ws/src/build/status_display -- -j2 -l2
+[41.525s] Invoking command in '/home/ros/chapt3/topic_practice_ws/src/build/status_display': CMAKE_PREFIX_PATH=/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces:/home/ros/chapt3/topic_practice_ws/src/install/status_display:/home/ros/chapt3/topic_practice_ws/src/install/status_publisher:/opt/ros/humble /usr/bin/cmake --install /home/ros/chapt3/topic_practice_ws/src/build/status_display
+[41.549s] -- Install configuration: ""
+[41.553s] -- Up-to-date: /home/ros/chapt3/topic_practice_ws/src/install/status_display/lib/status_display/hello_qt
+[41.555s] -- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_display/lib/status_display/sys_status_display
+[41.564s] -- Set runtime path of "/home/ros/chapt3/topic_practice_ws/src/install/status_display/lib/status_display/sys_status_display" to ""
+[41.565s] -- Up-to-date: /home/ros/chapt3/topic_practice_ws/src/install/status_display/share/ament_index/resource_index/package_run_dependencies/status_display
+[41.565s] -- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_display/share/ament_index/resource_index/parent_prefix_path/status_display
+[41.570s] -- Up-to-date: /home/ros/chapt3/topic_practice_ws/src/install/status_display/share/status_display/environment/ament_prefix_path.sh
+[41.570s] -- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_display/share/status_display/environment/ament_prefix_path.dsv
+[41.570s] -- Up-to-date: /home/ros/chapt3/topic_practice_ws/src/install/status_display/share/status_display/environment/path.sh
+[41.570s] -- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_display/share/status_display/environment/path.dsv
+[41.572s] -- Up-to-date: /home/ros/chapt3/topic_practice_ws/src/install/status_display/share/status_display/local_setup.bash
+[41.573s] -- Up-to-date: /home/ros/chapt3/topic_practice_ws/src/install/status_display/share/status_display/local_setup.sh
+[41.575s] -- Up-to-date: /home/ros/chapt3/topic_practice_ws/src/install/status_display/share/status_display/local_setup.zsh
+[41.575s] -- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_display/share/status_display/local_setup.dsv
+[41.575s] -- Installing: /home/ros/chapt3/topic_practice_ws/src/install/status_display/share/status_display/package.dsv
+[41.578s] -- Up-to-date: /home/ros/chapt3/topic_practice_ws/src/install/status_display/share/ament_index/resource_index/packages/status_display
+[41.578s] -- Up-to-date: /home/ros/chapt3/topic_practice_ws/src/install/status_display/share/status_display/cmake/status_displayConfig.cmake
+[41.579s] -- Up-to-date: /home/ros/chapt3/topic_practice_ws/src/install/status_display/share/status_display/cmake/status_displayConfig-version.cmake
+[41.582s] -- Up-to-date: /home/ros/chapt3/topic_practice_ws/src/install/status_display/share/status_display/package.xml
+[41.583s] Invoked command in '/home/ros/chapt3/topic_practice_ws/src/build/status_display' returned '0': CMAKE_PREFIX_PATH=/home/ros/chapt3/topic_practice_ws/src/install/status_interfaces:/home/ros/chapt3/topic_practice_ws/src/install/status_display:/home/ros/chapt3/topic_practice_ws/src/install/status_publisher:/opt/ros/humble /usr/bin/cmake --install /home/ros/chapt3/topic_practice_ws/src/build/status_display
